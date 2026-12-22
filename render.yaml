@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: astolfo-control-relay
+    env: python
+    plan: free
+    buildCommand: "true"
+    startCommand: python relay.py
